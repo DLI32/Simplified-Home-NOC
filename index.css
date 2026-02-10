@@ -3,11 +3,18 @@
 @tailwind utilities;
 
 @layer base {
-  * {
-    @apply border-border;
-  }
   body {
-    @apply bg-background text-foreground;
-    font-feature-settings: "rlig" 1, "calt" 1;
+    margin: 0;
+    padding: 0;
+    /* 既然是 Home NOC，背景用深色调比较好看 */
+    background-color: #020617; 
+    color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
+}
+
+/* 移除所有可能导致报错的 @apply 自定义变量 */
+* {
+  border-color: rgba(255, 255, 255, 0.1);
 }
